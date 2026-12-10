@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Access Abroad mark">
+  <path d="M17 50V31a15 15 0 0 1 30 0v19" fill="none" stroke="#0E4B47" stroke-width="5" stroke-linecap="round"/>
+  <path d="M10 50h44" fill="none" stroke="#0E4B47" stroke-width="5" stroke-linecap="round"/>
+  <path d="M32 43V25" fill="none" stroke="#E3A03C" stroke-width="5" stroke-linecap="round"/>
+  <path d="m25 32 7-7 7 7" fill="none" stroke="#E3A03C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
