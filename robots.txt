@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://accessabroad.github.io/sitemap.xml
+
+Sitemap: https://access-abroad.github.io/sitemap.xml
